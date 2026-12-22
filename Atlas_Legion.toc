@@ -38,6 +38,7 @@
 ## Category-zhTW: 地圖
 ## X-Category: Map
 ## X-Date: @project-date-iso@
+## X-License: GPL-2.0-or-later
 ## X-Website: https://www.curseforge.com/wow/addons/atlas-legion
 ## X-Curse-Project-ID: 100963
 ## X-WoWI-ID: 24172
